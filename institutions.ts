@@ -1,0 +1,48 @@
+import { Institution } from '../types';
+
+export const INSTITUTIONS_DATA: Institution[] = [
+  {
+    id: 'inst-muj',
+    name: 'Manipal University Jaipur (MUJ)',
+    code: 'MUJ',
+    city: 'Jaipur',
+    country: 'India',
+    officialEmailDomains: ['jaipur.manipal.edu'],
+    verificationStatus: 'Verified',
+    studentCount: 14500,
+    placementRate: 87,
+  },
+  {
+    id: 'inst-iit-delhi',
+    name: 'Indian Institute of Technology Delhi',
+    code: 'IITD',
+    city: 'New Delhi',
+    country: 'India',
+    officialEmailDomains: ['iitd.ac.in'],
+    verificationStatus: 'Verified',
+    studentCount: 8500,
+    placementRate: 96,
+  },
+  {
+    id: 'inst-vit',
+    name: 'Vellore Institute of Technology',
+    code: 'VIT',
+    city: 'Vellore',
+    country: 'India',
+    officialEmailDomains: ['vit.ac.in', 'vitstudent.ac.in'],
+    verificationStatus: 'Verified',
+    studentCount: 39000,
+    placementRate: 82,
+  },
+  {
+    id: 'inst-bits-pilani',
+    name: 'Birla Institute of Technology and Science, Pilani',
+    code: 'BITS',
+    city: 'Pilani',
+    country: 'India',
+    officialEmailDomains: ['pilani.bits-pilani.ac.in'],
+    verificationStatus: 'Verified',
+    studentCount: 17000,
+    placementRate: 91,
+  },
+];
