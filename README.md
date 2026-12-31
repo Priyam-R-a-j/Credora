@@ -3,11 +3,11 @@ A career-readiness and talent-verification platform concept that connects studen
 **Prototype.** Sign-in, verification and dashboard data are simulated. Companies, people, listings and institutional links shown in the app are sample data. Credora is not affiliated with or endorsed by any of them.
 Home
 **Features**
-**Skill Map**: skills with proficiency levels and attached evidence
-**Verified Skills**: a proctored-assessment and credential flow (demo)
-**Opportunities**: internship and job listings ranked by match score
-**Dashboards**: student, recruiter, university and admin views
-**Career advice**: uses the Gemini API if a key is set, otherwise returns a fixed sample response
+Skill Map: skills with proficiency levels and attached evidence
+Verified Skills: a proctored-assessment and credential flow (demo)
+Opportunities: internship and job listings ranked by match score
+Dashboards: student, recruiter, university and admin views
+Career advice: uses the Gemini API if a key is set, otherwise returns a fixed sample response
 **Tech Stack**
  React, TypeScript, Vite, Tailwind CSS, Express
 **Run Locally**
